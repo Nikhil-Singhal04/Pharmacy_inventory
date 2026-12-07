@@ -37,7 +37,7 @@ services:
       args:
         APP_VERSION: 1.0.0
         GIT_SHA: compose
-    image: ${API_IMAGE:-pharmacy-api:${IMAGE_TAG:-latest}}
+    image: ${API_IMAGE:-pharmacy-api:${-latest}}
     container_name: pharmacy_api
     restart: unless-stopped
     security_opt:
